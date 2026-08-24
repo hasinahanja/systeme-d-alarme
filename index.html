@@ -1,0 +1,926 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SmartGuard | Système d'Alarme & Anti-Intrusion</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header class="header">
+
+        <div class="logo">
+            <div class="logo-icon">
+                <img src="./ispm.jpg" alt="logo">
+
+            </div>
+
+            <div>
+                <strong>CITADEL<span>SECURITY</span></strong>
+                <small>ISPM • ESIIA</small>
+            </div>
+        </div>
+
+        <nav class="navbar">
+            <a href="#home" class="active">Accueil</a>
+            <a href="#apropos">À propos</a>
+            <a href="#fonctionnement">Fonctionnement</a>
+            <a href="#materiels">Matériels</a>
+            <a href="#galerie">Galerie</a>
+            <a href="#equipe">Équipe</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <button class="menu-btn" id="menuBtn">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+    </header>
+
+
+    <!-- ================= HERO ================= -->
+
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <div class="status">
+                <span></span>
+                SYSTÈME D'ALARME ET ANTI-INTRUSION
+            </div>
+
+            <h1>
+                Protégez votre
+                <span>maison</span>
+                intelligemment.
+            </h1>
+
+            <p>
+                Un système d'alarme et d'anti-intrusion intelligent
+                capable de détecter les mouvements suspects,
+                analyser les données et déclencher automatiquement
+                une alerte.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#apropos" class="btn primary">
+                    Découvrir le projet
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+                <a href="#fonctionnement" class="btn secondary">
+                    <i class="fa-solid fa-play"></i>
+                    Voir le fonctionnement
+                </a>
+
+            </div>
+
+            <div class="hero-stats">
+
+                <div>
+                    <strong>24/7</strong>
+                    <span>Surveillance</span>
+                </div>
+
+                <div>
+                    <strong>100%</strong>
+                    <span>Automatisé</span>
+                </div>
+
+                <div>
+                    <strong>ESP32</strong>
+                    <span>Contrôleur</span>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="hero-visual">
+
+            <div class="circle circle-1"></div>
+            <div class="circle circle-2"></div>
+
+            <div class="security-card">
+
+                <div class="security-top">
+
+                    <span>
+                        <i class="fa-solid fa-shield-halved"></i>
+                        SMART SECURITY
+                    </span>
+
+                    <div class="online">
+                        <span></span>
+                        ONLINE
+                    </div>
+
+                </div>
+
+                <div class="shield">
+                    <i class="fa-solid fa-shield-halved"></i>
+                </div>
+
+                <h3>Système sécurisé</h3>
+
+                <p>
+                    Tous les capteurs fonctionnent normalement.
+                </p>
+
+                <div class="security-progress">
+                    <div></div>
+                </div>
+
+                <small>
+                    Surveillance active
+                </small>
+
+            </div>
+
+            <div class="floating-card card-one">
+                <i class="fa-solid fa-radar"></i>
+                <div>
+                    <strong>PIR</strong>
+                    <span>Détection active</span>
+                </div>
+            </div>
+
+            <div class="floating-card card-two">
+                <i class="fa-solid fa-bell"></i>
+                <div>
+                    <strong>ALERTE</strong>
+                    <span>Système prêt</span>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= ABOUT ================= -->
+
+    <section class="section about" id="apropos">
+
+        <div class="section-title">
+
+            <span>01 • À PROPOS</span>
+
+            <h2>
+                Une sécurité pensée
+                <strong>intelligemment.</strong>
+            </h2>
+
+            <p>
+                SmartGuard est un projet électronique développé dans
+                le cadre de la formation ESIIA à l'ISPM.
+            </p>
+
+        </div>
+
+
+        <div class="about-grid">
+
+            <div class="about-image">
+
+                <img src="logo.jpg" alt="Système de sécurité">
+
+                <div class="image-badge">
+                    <i class="fa-solid fa-microchip"></i>
+
+                    <div>
+                        <strong>SYSTEME D'ALARME</strong>
+                        <span>Technology</span>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <div class="about-text">
+
+                <h3>
+                    Une solution moderne
+                    contre les intrusions.
+                </h3>
+
+                <p>
+                    Le système utilise plusieurs capteurs électroniques
+                    afin de surveiller en permanence l'environnement.
+                </p>
+
+                <p>
+                    Lorsqu'une présence suspecte est détectée,
+                    l'ESP32 analyse les informations reçues et peut
+                    déclencher différents mécanismes de sécurité.
+                </p>
+
+                <div class="features">
+
+                    <div>
+                        <i class="fa-solid fa-check"></i>
+                        Détection automatique
+                    </div>
+
+                    <div>
+                        <i class="fa-solid fa-check"></i>
+                        Alarme instantanée
+                    </div>
+
+                    <div>
+                        <i class="fa-solid fa-check"></i>
+                        Affichage LCD
+                    </div>
+
+                    <div>
+                        <i class="fa-solid fa-check"></i>
+                        Surveillance intelligente
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= OBJECTIFS ================= -->
+
+    <section class="section objectives">
+
+        <div class="section-title center">
+
+            <span>02 • OBJECTIFS</span>
+
+            <h2>
+                Ce que notre système
+                <strong>permet.</strong>
+            </h2>
+
+        </div>
+
+
+        <div class="objective-grid">
+
+            <div class="objective-card">
+
+                <div class="icon">
+                    <i class="fa-solid fa-house-lock"></i>
+                </div>
+
+                <span>01</span>
+
+                <h3>Sécuriser</h3>
+
+                <p>
+                    Renforcer la sécurité d'une habitation,
+                    d'un bureau ou d'un espace professionnel.
+                </p>
+
+            </div>
+
+
+            <div class="objective-card">
+
+                <div class="icon">
+                    <i class="fa-solid fa-person-circle-exclamation"></i>
+                </div>
+
+                <span>02</span>
+
+                <h3>Détecter</h3>
+
+                <p>
+                    Identifier automatiquement une présence
+                    ou un mouvement suspect.
+                </p>
+
+            </div>
+
+
+            <div class="objective-card">
+
+                <div class="icon">
+                    <i class="fa-solid fa-bell"></i>
+                </div>
+
+                <span>03</span>
+
+                <h3>Alerter</h3>
+
+                <p>
+                    Déclencher une alarme sonore et visuelle
+                    en cas d'anomalie.
+                </p>
+
+            </div>
+
+
+            <div class="objective-card">
+
+                <div class="icon">
+                    <i class="fa-solid fa-mobile-screen-button"></i>
+                </div>
+
+                <span>04</span>
+
+                <h3>Notifier</h3>
+
+                <p>
+                    Préparer l'intégration d'un système
+                    de notification à distance.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= FONCTIONNEMENT ================= -->
+
+    <section class="section process" id="fonctionnement">
+
+        <div class="section-title center">
+
+            <span>03 • FONCTIONNEMENT</span>
+
+            <h2>
+                Comment fonctionne
+                <strong>Système d'alarme ?</strong>
+            </h2>
+
+        </div>
+
+
+        <div class="process-grid">
+
+            <div class="process-card">
+
+                <div class="number">01</div>
+
+                <i class="fa-solid fa-person-walking"></i>
+
+                <h3>Surveillance</h3>
+
+                <p>
+                    Le capteur PIR surveille constamment
+                    les mouvements dans la zone protégée.
+                </p>
+
+            </div>
+
+
+            <div class="process-line"></div>
+
+
+            <div class="process-card">
+
+                <div class="number">02</div>
+
+                <i class="fa-solid fa-ruler-horizontal"></i>
+
+                <h3>Détection</h3>
+
+                <p>
+                    Le HC-SR04 mesure la distance entre
+                    le capteur et les objets détectés.
+                </p>
+
+            </div>
+
+
+            <div class="process-line"></div>
+
+
+            <div class="process-card">
+
+                <div class="number">03</div>
+
+                <i class="fa-solid fa-microchip"></i>
+
+                <h3>Traitement</h3>
+
+                <p>
+                    L'ESP32 analyse les données et décide
+                    de l'action à effectuer.
+                </p>
+
+            </div>
+
+
+            <div class="process-line"></div>
+
+
+            <div class="process-card">
+
+                <div class="number">04</div>
+
+                <i class="fa-solid fa-triangle-exclamation"></i>
+
+                <h3>Alarme</h3>
+
+                <p>
+                    Le buzzer, les LEDs, le servo et le LCD
+                    réagissent selon l'état du système.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= MATERIELS ================= -->
+
+    <section class="section materials" id="materiels">
+
+        <div class="section-title center">
+
+            <span>04 • HARDWARE</span>
+
+            <h2>
+                Matériels
+                <strong>utilisés.</strong>
+            </h2>
+
+            <p>
+                Les principaux composants électroniques
+                qui constituent notre système.
+            </p>
+
+        </div>
+
+
+        <div class="material-grid">
+
+            <div class="material-card">
+
+                <div class="material-image">
+                    <img src="ESP32S_38Pin_Development_Board_WIFI_BLUETOOTH_2.jpg" alt="ESP32">
+                </div>
+
+                <div class="material-info">
+                    <span>01</span>
+                    <h3>ESP32</h3>
+                    <p>Microcontrôleur principal</p>
+                </div>
+
+            </div>
+
+
+            <div class="material-card">
+
+                <div class="material-image">
+                    <img src="a-pir-motion-sensor.jpg" alt="PIR">
+                </div>
+
+                <div class="material-info">
+                    <span>02</span>
+                    <h3>Capteur PIR</h3>
+                    <p>Détection de mouvement</p>
+                </div>
+
+            </div>
+
+
+            <div class="material-card">
+
+                <div class="material-image">
+                    <img src="images (2).jpeg" alt="HC-SR04">
+                </div>
+
+                <div class="material-info">
+                    <span>03</span>
+                    <h3>HC-SR04</h3>
+                    <p>Mesure de distance</p>
+                </div>
+
+            </div>
+
+
+            <div class="material-card">
+
+                <div class="material-image">
+                    <img src="_img20210901171455199993311.png" alt="LCD I2C">
+                </div>
+
+                <div class="material-info">
+                    <span>04</span>
+                    <h3>LCD I2C</h3>
+                    <p>Interface d'affichage</p>
+                </div>
+
+            </div>
+
+
+            <div class="material-card">
+
+                <div class="material-image">
+                    <img src="servo.jpeg" alt="Servo">
+                </div>
+
+                <div class="material-info">
+                    <span>05</span>
+                    <h3>Servo moteur</h3>
+                    <p>Actionneur mécanique</p>
+                </div>
+
+            </div>
+
+
+            <div class="material-card">
+
+                <div class="material-image">
+                    <img src="images (5).jpeg" alt="RFID">
+                </div>
+
+                <div class="material-info">
+                    <span>06</span>
+                    <h3>RFID</h3>
+                    <p>Identification</p>
+                </div>
+
+            </div>
+
+
+            <div class="material-card">
+
+                <div class="material-image">
+                    <img src="otronic-10-diodes-led-de-5-couleurs-differentes.jpg" alt="LED">
+                </div>
+
+                <div class="material-info">
+                    <span>07</span>
+                    <h3>LED</h3>
+                    <p>Indication visuelle</p>
+                </div>
+
+            </div>
+
+
+            <div class="material-card">
+
+                <div class="material-image buzzer-image">
+                    <img src="./images (3).jpeg" alt="">
+                    <i class="fa-solid fa-volume-high"></i>
+                </div>
+
+                <div class="material-info">
+                    <span>08</span>
+                    <h3>Buzzer</h3>
+                    <p>Alarme sonore</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= ARCHITECTURE ================= -->
+
+    <section class="architecture">
+
+        <div class="architecture-content">
+
+            <div>
+
+                <span class="mini-title">
+                    ARCHITECTURE DU SYSTÈME
+                </span>
+
+                <h2>
+                    Des capteurs jusqu'à
+                    <strong>l'alerte.</strong>
+                </h2>
+
+                <p>
+                    Chaque composant joue un rôle précis dans
+                    la chaîne de sécurité.
+                </p>
+
+            </div>
+
+
+            <div class="architecture-flow">
+
+                <div class="flow-item">
+                    <i class="fa-solid fa-eye"></i>
+                    <span>Capteurs</span>
+                </div>
+
+                <i class="fa-solid fa-arrow-right"></i>
+
+                <div class="flow-item active">
+                    <i class="fa-solid fa-microchip"></i>
+                    <span>ESP32</span>
+                </div>
+
+                <i class="fa-solid fa-arrow-right"></i>
+
+                <div class="flow-item">
+                    <i class="fa-solid fa-bell"></i>
+                    <span>Alerte</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= GALERIE ================= -->
+
+    <section class="section gallery-section" id="galerie">
+
+        <div class="section-title center">
+
+            <span>05 • PROJET</span>
+
+            <h2>
+                Notre
+                <strong>Galerie.</strong>
+            </h2>
+
+        </div>
+
+
+        <div class="gallery">
+
+            <div class="gallery-item large">
+                <img src="sary3.jpg" alt="Projet">
+                <div class="gallery-overlay">
+                    <span>Prototype</span>
+                    <i class="fa-solid fa-expand"></i>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <img src="sary4.jpg" alt="Projet">
+                <div class="gallery-overlay">
+                    <span>Circuit</span>
+                    <i class="fa-solid fa-expand"></i>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <img src="sary2.jpg" alt="Projet">
+                <div class="gallery-overlay">
+                    <span>Installation</span>
+                    <i class="fa-solid fa-expand"></i>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <img src="sary2.jpg" alt="Projet">
+                <div class="gallery-overlay">
+                    <span>SmartGuard</span>
+                    <i class="fa-solid fa-expand"></i>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= EQUIPE ================= -->
+
+    <section class="section team-section" id="equipe">
+
+        <div class="section-title center">
+
+            <span>06 • TEAM</span>
+
+            <h2>
+                Notre
+                <strong>équipe.</strong>
+            </h2>
+
+            <p>
+                Une équipe ESIIA réunie autour d'un même projet.
+            </p>
+
+        </div>
+
+
+        <div class="team-grid">
+
+            <div class="member">
+                <div class="member-avatar">
+                    H
+                </div>
+                <h3>Hasina</h3>
+                <span>Web • Circuit</span>
+            </div>
+
+
+            <div class="member">
+                <div class="member-avatar">
+                    S
+                </div>
+                <h3>Steev</h3>
+                <span>Programmation</span>
+            </div>
+
+
+            <div class="member">
+                <div class="member-avatar">
+                    F
+                </div>
+                <h3>Fitia</h3>
+                <span>Circuit électronique</span>
+            </div>
+
+
+            <div class="member">
+                <div class="member-avatar">
+                    N
+                </div>
+                <h3>Nandrianina</h3>
+                <span>Circuit électronique</span>
+            </div>
+
+
+            <div class="member">
+                <div class="member-avatar">
+                    M
+                </div>
+                <h3>Menja</h3>
+                <span>Application</span>
+            </div>
+
+
+            <div class="member">
+                <div class="member-avatar">
+                    N
+                </div>
+                <h3>Nomena</h3>
+                <span>Circuit électronique</span>
+            </div>
+
+
+            <div class="member">
+                <div class="member-avatar">
+                    R
+                </div>
+                <h3>Riantsoa</h3>
+                <span>Maquette • Logo • Documentation</span>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= CONTACT ================= -->
+
+    <section class="contact-section" id="contact">
+
+        <div class="contact-box">
+
+            <div class="contact-text">
+
+                <span>07 • CONTACT</span>
+
+                <h2>
+                    Une question sur
+                    <strong>notre projet ?</strong>
+                </h2>
+
+                <p>
+                    N'hésitez pas à nous contacter pour obtenir
+                    plus d'informations sur SmartGuard.
+                </p>
+
+            </div>
+
+
+            <div class="contact-info">
+
+                <div>
+                    <i class="fa-solid fa-location-dot"></i>
+
+                    <div>
+                        <span>Établissement</span>
+                        <strong>ISPM — ESIIA</strong>
+                    </div>
+                </div>
+
+
+                <div>
+                    <i class="fa-solid fa-envelope"></i>
+
+                    <div>
+                        <span>Email</span>
+                        <strong>ispm.edu@gmail.com</strong>
+                    </div>
+                </div>
+
+
+                <div>
+                    <i class="fa-solid fa-phone"></i>
+
+                    <div>
+                        <span>Téléphone</span>
+                        <strong>+261 33 12 171 60</strong>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <div class="footer-top">
+
+            <div class="footer-brand">
+
+                <div class="logo">
+                    <div class="logo-icon">
+                        <img src="./ispm.jpg" alt="logo">
+
+                    </div>
+
+                    <div>
+                        <strong>CITADEL<span>SECURITY</span></strong>
+                        <small>ISPM • ESIIA</small>
+                    </div>
+                </div>
+
+                <p>
+                    Système d'Alarme et Anti-Intrusion
+                    intelligent.
+                </p>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <a href="#home">Accueil</a>
+                <a href="#apropos">À propos</a>
+                <a href="#fonctionnement">Fonctionnement</a>
+                <a href="#materiels">Matériels</a>
+                <a href="#equipe">Équipe</a>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>
+                © 2026 CITADEL SECURITY — ESIIA / ISPM
+            </p>
+
+            <p>
+                Projet académique
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- BACK TO TOP -->
+
+    <button id="topBtn">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+
+    <!-- JS -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
