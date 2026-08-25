@@ -1,7 +1,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap');
 
 /* =========================================================
-   SMARTGUARD — PROFESSIONAL + ANIMATED DESIGN
+   SYSTEME D'ALARME ET ANTI-INTRUSION
 ========================================================= */
 
 :root {
@@ -111,7 +111,7 @@ body::before {
         transparent 95%
     );
 
-    -webkit-mask-image: linear-gradient(
+    -webkit-mask-image: linear-gradient(  
         to bottom,
         black,
         rgba(0, 0, 0, 0.75),
